@@ -72,3 +72,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B73,100:00BFFF&height=100&section=footer"/>
 
 </div>
+<h2 align="center">🐍 My Contribution Graph</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/satyabratarout021-boop/satyabratarout021-boop/output/github-snake-dark.svg" width="100%">
+</p>
